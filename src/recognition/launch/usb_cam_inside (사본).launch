@@ -1,0 +1,24 @@
+<launch>
+  <node name="usb_cam1" pkg="usb_cam" type="usb_cam_node" output="screen">
+    <param name="video_device" value="/dev/v4l/by-path/pci-0000:06:00.3-usb-0:1:1.0-video-index0" />
+    <param name="image_width" value="1280" />
+    <param name="image_height" value="720" />
+    <param name="pixel_format" value="yuyv" />
+    <param name="color_format" value="yuv422p" />
+    <param name="camera_frame_id" value="usb_cam0" />
+    <param name="io_method" value="mmap" />
+  </node>
+  
+  <node name="usb_cam2" pkg="usb_cam" type="usb_cam_node" output="screen">
+    <param name="video_device" value="/dev/v4l/by-path/pci-0000:06:00.4-usb-0:2.3:1.0-video-index0" />
+    <param name="image_width" value="1280" />
+    <param name="image_height" value="720" />
+    <param name="pixel_format" value="yuyv" />
+    <param name="color_format" value="yuv422p" />
+    <param name="camera_frame_id" value="usb_cam0" />
+    <param name="io_method" value="mmap" />
+  </node>
+  
+
+</launch>
+

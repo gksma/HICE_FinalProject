@@ -1,0 +1,49 @@
+sections:
+  - start_idx: 0
+    end_idx: 130
+    section_id: 1
+    target_vel: 11.0
+  - start_idx: 131
+    end_idx: 200
+    section_id: 99
+    target_vel: 15.0
+  - start_idx: 201
+    end_idx: 270
+    section_id: 99
+    target_vel: 20.0
+  - start_idx: 271
+    end_idx: 295
+    section_id: 99
+    target_vel: 15.0
+  - start_idx: 296
+    end_idx: 485
+    section_id: 99
+    target_vel: 20.0
+  - start_idx: 486
+    end_idx: 710
+    section_id: 8
+    target_vel: 11.0
+  - start_idx: 711
+    end_idx: 745
+    section_id: 99
+    target_vel: 20.0
+  - start_idx: 746
+    end_idx: 785
+    section_id: 99
+    target_vel: 11.0
+  - start_idx: 786
+    end_idx: 850
+    section_id: 10
+    target_vel: 11.0
+  - start_idx: 851
+    end_idx: 960
+    section_id: 99
+    target_vel: 20.0
+  - start_idx: 961
+    end_idx: 980
+    section_id: 99
+    target_vel: 11.0
+  - start_idx: 981
+    end_idx: 999999
+    section_id: 9
+    target_vel: 11.0

@@ -1,0 +1,21 @@
+<launch>
+  <node pkg="rviz" type="rviz" name="rviz" args="-d /home/siewoo/catkin_ws/src/inside/rviz/inside.rviz" output="screen" />
+  
+  <!-- 컨트롤 -->
+  <node name="pp" pkg="stier" type="pp" output="screen" respawn="true" launch-prefix="xterm -e" /> 
+
+  <node name="object_detector" pkg="object_detector" type="object_detector" output="screen" respawn="true" launch-prefix="xterm -e" /> 
+  
+  <node name="crackdown_ocr" pkg="application" type="parking_crackdown_ocr.py" output="screen" respawn="true" launch-prefix="xterm -e" /> 
+  
+  <node name="detect_lane" pkg="inside" type="detect_lane_opencv.py" output="screen" respawn="true" launch-prefix="xterm -e" /> 
+  <node name="lane_control" pkg="inside" type="lane_control_opencv.py" output="screen" respawn="true" launch-prefix="xterm -e" />
+  <node name="avoid_car" pkg="inside" type="avoid_car.py" output="screen" respawn="true" launch-prefix="xterm -e" /> 
+  <node name="parking_crackdown" pkg="inside" type="parking_crackdown.py" output="screen" respawn="true" launch-prefix="xterm -e" />
+  <node name="stop_human" pkg="inside" type="stop_human.py" output="screen" respawn="true" launch-prefix="xterm -e" /> 
+  <node name="stopline" pkg="inside" type="stopline_opencv.py" output="screen" respawn="true" launch-prefix="xterm -e" /> 
+  <node name="traffic_light" pkg="inside" type="traffic_light_opencv.py" output="screen" respawn="true" launch-prefix="xterm -e" /> 
+  
+  
+
+</launch>

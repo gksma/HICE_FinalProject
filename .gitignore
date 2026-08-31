@@ -1,0 +1,5 @@
+﻿*.pt
+*.pth
+build/
+devel/
+*.bag

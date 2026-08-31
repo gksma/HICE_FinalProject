@@ -1,0 +1,6 @@
+[Desktop Entry]
+Encoding=UTF-8
+Name=Link to 
+Type=Link
+URL=file:///home/smk/catkin_ws/src/lidar/lane_detect/LiDAR-LANE-DETECTION/src/lane_detection.cpp
+Icon=text-x-c++src

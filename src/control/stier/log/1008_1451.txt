@@ -1,0 +1,6 @@
+no.	car.x	car.y	car.heading	car.cmd_steer	car.feedback_steer	target_x	target_y	
+0	0	0	0	0	0	0	0	
+1	0	0	0	0	0	0	0	
+2	0	0	0	0	0	0	0	
+3	0	0	0	0	0	0	0	
+4	0	0	0	0	0	0	0	

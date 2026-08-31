@@ -1,0 +1,23 @@
+<launch>
+
+
+  <!-- 이미지 전송 -->
+  <node name="upload_image_cam1" pkg="application" type="upload_image_cam1.py" output="screen" respawn="true" />
+  <node name="upload_image_cam2" pkg="application" type="upload_image_cam2.py" output="screen" respawn="true" />
+  <node name="upload_image_cam3" pkg="application" type="upload_image_cam3.py" output="screen" respawn="true" />
+
+
+  <!-- GPS 전송 (속도, 위치) -->
+  <node name="upload_gps" pkg="application" type="upload_gps.py" output="screen" respawn="true" />
+  
+  <!-- 경고 메시지 수신 -->
+  <node name="get_warning" pkg="application" type="get_warning.py" output="screen" respawn="true" />
+  
+  <!-- 녹화 -->
+  <node name="record_cam1" pkg="application" type="record_cam1.py" output="screen" respawn="true" />
+  <node name="record_cam2" pkg="application" type="record_cam2.py" output="screen" respawn="true" />
+  <node name="record_cam3" pkg="application" type="record_cam3.py" output="screen" respawn="true" />
+  
+  
+
+</launch>
